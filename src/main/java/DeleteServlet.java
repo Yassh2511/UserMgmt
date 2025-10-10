@@ -61,4 +61,17 @@ public class DeleteServlet extends HttpServlet {
     protected void doPost(HttpServletRequest req, HttpServletResponse res) throws ServletException, IOException {
         doGet(req,res);
     }
+
+
+      pw.println("<a href='home.html'><button class='btn btn-outline-success'>Home</button></a>");
+        pw.println("&nbsp; &nbsp;");
+        pw.println("<a href='showdata'><button class='btn btn-outline-success'>Show User</button></a>");
+        pw.println("</div>");
+        //close the stram
+        pw.close();
+    }
+    @Override
+    protected void doPost(HttpServletRequest req, HttpServletResponse res) throws ServletException, IOException {
+        doGet(req,res);
+    }
 }
